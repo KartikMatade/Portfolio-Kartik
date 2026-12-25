@@ -13,7 +13,7 @@ export const profile = {
   location: "Nagpur, Maharashtra, India",
   email: "kartikmatade2006@gmail.com",
   socials: {
-    github: "https://github.com/kartikmatade2006",
+    github: "https://github.com/KartikMatade",
     linkedin: "https://www.linkedin.com/in/kartik-matade-548011312/",
   },
   // used in the hero terminal animation
@@ -54,6 +54,7 @@ export const skills = [
 
   { name: "Data Analysis", icon: "dataAnalysis", category: "Data & ML", level: 78 },
   { name: "Machine Learning", icon: "ml", category: "Data & ML", level: 76 },
+  { name: "NLP", icon: "ml", category: "Data & ML", level: 70 },
 
   { name: "Problem Solving", icon: "problemSolving", category: "Soft Skills", level: 88 },
   { name: "Communication", icon: "communication", category: "Soft Skills", level: 85 },
@@ -107,25 +108,35 @@ export const certifications = [
 
 export const projects = [
   {
-    title: "Insurance Price Predictor",
+    title: "Heart Disease Prediction System",
     description:
-      "A machine learning web app that estimates a person's medical insurance premium from inputs like age, BMI, smoking status and region. Built around a linear regression model trained on real insurance data, wrapped in a simple, friendly interface.",
-    tech: ["Python", "scikit-learn", "Linear Regression", "Pandas", "Flask/Streamlit"],
-    liveLink: "https://insurance-price-zrc1.onrender.com",
-    repoLink: "",
-    logo: "insurance",
+      "Predicts heart disease risk from clinical features. I compared 5 classifiers and selected SVM, which reached 85% accuracy and a 0.8516 F1-score on the test set.",
+    tech: ["Python", "scikit-learn", "SVM", "Pandas", "Streamlit"],
+    liveLink: "https://heartdisease45.streamlit.app",
+    repoLink: "https://github.com/kartikmatade2006/HeartDiseasemodel",
+    logo: "generic",
     featured: true,
   },
-  // 👇 Add your next project here — just copy this shape.
-  // {
-  //   title: "Your Next Project",
-  //   description: "One or two sentences about what it does and why it's useful.",
-  //   tech: ["React", "Node.js"],
-  //   liveLink: "https://your-live-link.com",
-  //   repoLink: "https://github.com/kartikmatade2006/your-repo",
-  //   logo: "generic",
-  //   featured: false,
-  // },
+  {
+    title: "Movie Recommendation System (NLP)",
+    description:
+      "Suggests 10 similar movies using overview, genres and tagline text from 45,000+ movies, with TF-IDF vectorization and cosine similarity.",
+    tech: ["Python", "NLTK", "TF-IDF", "scikit-learn", "Streamlit", "Render"],
+    liveLink: "https://kartikmatade-movie-recommendation-nlp-app-0hzioz.streamlit.app/",
+    repoLink: "https://github.com/KartikMatade/movie-recommendation-NLP",
+    logo: "generic",
+    featured: false,
+  },
+  {
+    title: "Insurance Price Predictor",
+    description:
+      "Estimates a medical insurance premium from inputs like age, BMI, smoking status and region, using a linear regression model trained on 1,337 records.",
+    tech: ["Python", "scikit-learn", "Linear Regression", "Pandas", "Flask"],
+    liveLink: "https://insurance-price-zrc1.onrender.com",
+    repoLink: "https://github.com/kartikmatade2006/Insurance-model",
+    logo: "insurance",
+    featured: false,
+  },
 ];
 
 export const navLinks = [
