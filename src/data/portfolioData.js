@@ -108,15 +108,16 @@ export const certifications = [
 
 export const projects = [
   {
-    title: "Heart Disease Prediction System",
+    title: "Agentic Hybrid RAG Assistant",
     description:
-      "Predicts heart disease risk from clinical features. I compared 5 classifiers and selected SVM, which reached 85% accuracy and a 0.8516 F1-score on the test set.",
-    tech: ["Python", "scikit-learn", "SVM", "Pandas", "Streamlit"],
-    liveLink: "https://heartdisease45.streamlit.app",
-    repoLink: "https://github.com/kartikmatade2006/HeartDiseasemodel",
+      "An agentic PDF question-answering assistant that returns grounded answers with exact page citations. Combines dense vector search and BM25 via Reciprocal Rank Fusion, uses a LangGraph agent for relevance grading and query rewriting, and benchmarks faithfulness with an LLM-as-a-judge evaluation pipeline.",
+    tech: ["Python", "LangGraph", "FastAPI", "Streamlit", "BM25", "RAG", "Groq"],
+    liveLink: "https://agentic-hybrid-rag-assistant-with-automated-evaluationgit-ls5c.streamlit.app/",
+    repoLink: "https://github.com/KartikMatade/Agentic-Hybrid-RAG-Assistant-with-Automated-Evaluation.git",
     logo: "generic",
     featured: true,
   },
+
   {
     title: "Movie Recommendation System (NLP)",
     description:
@@ -126,6 +127,16 @@ export const projects = [
     repoLink: "https://github.com/KartikMatade/movie-recommendation-NLP",
     logo: "generic",
     featured: false,
+  },
+  {
+    title: "Heart Disease Prediction System",
+    description:
+      "Predicts heart disease risk from clinical features. I compared 5 classifiers and selected SVM, which reached 85% accuracy and a 0.8516 F1-score on the test set.",
+    tech: ["Python", "scikit-learn", "SVM", "Pandas", "Streamlit"],
+    liveLink: "https://heartdisease45.streamlit.app",
+    repoLink: "https://github.com/kartikmatade2006/HeartDiseasemodel",
+    logo: "generic",
+    featured: true,
   },
   {
     title: "Insurance Price Predictor",
